@@ -24,3 +24,18 @@ langkah langkah untuk membuat operasi CRUD dengan Codeigniter 4
 ![10](https://user-images.githubusercontent.com/62320683/87679011-daa50300-c7a5-11ea-9d5b-1942efc453b4.PNG)
 11. Kemudian tambahkan fungsi edit dan update didalam controller user, yang fungsinya untuk mengedit data dan updata data nya nanti. Masukkan kodenya seperti dibawah ini 
 ![11](https://user-images.githubusercontent.com/62320683/87679174-0fb15580-c7a6-11ea-8a2d-1c68cfd908a1.PNG)
+12. lalu kita coba akses dengan localhost:8080/login, berikut tampilan hasil akhirnya
+- login terlebih dahulu, masukkan email address dan password
+![13](https://user-images.githubusercontent.com/62320683/87679504-7767a080-c7a6-11ea-808e-cb9c4a4a4a56.PNG)
+-Setelah login Sukses tampilan halaman akan menampilkan data user 
+![14](https://user-images.githubusercontent.com/62320683/87679612-98c88c80-c7a6-11ea-9006-62b44476c1a2.PNG)
+-Lalu kita coba tambah data, klik tombol tambah data untuk menambahkan data user 
+![15](https://user-images.githubusercontent.com/62320683/87679735-bb5aa580-c7a6-11ea-8435-e00657bb878c.PNG)
+- lalu klik save , setelah itu akan kembalik ke halaman user dan menampilkan data yang sudah ditambahkan 
+![16](https://user-images.githubusercontent.com/62320683/87679993-12f91100-c7a7-11ea-86e0-b9145c8efe36.PNG)
+- kemudian kita coba delete data yang ingin kita hapus, klik tombol delete dan akan menampilkan alert data ingin didelete
+![17](https://user-images.githubusercontent.com/62320683/87680221-581d4300-c7a7-11ea-9446-55eba0292a41.PNG)
+- untuk edit data user, kita bisa langsung klik tombol edit. lalu akan masuk ke halaman edit data
+![18](https://user-images.githubusercontent.com/62320683/87680376-8dc22c00-c7a7-11ea-80b6-7a1c6c1773f3.PNG)
+- setelah itu kita akan kembali ke halaman data user dan data yang sudah kita edit sudah update dan tampilan seperti dibawah ini
+![19](https://user-images.githubusercontent.com/62320683/87680473-adf1eb00-c7a7-11ea-866e-e55542432237.PNG)
